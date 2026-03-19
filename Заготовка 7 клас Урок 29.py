@@ -1,4 +1,4 @@
-from tkinter import *
+from tkinter import * #створюємо віконний прєкт
 def triangle(x, y, a):
     c.create_line(x,y, x+a,y, width=5, fill='red')
     c.create_line(x+a,y, x+a//2,y+200, width=5,\
